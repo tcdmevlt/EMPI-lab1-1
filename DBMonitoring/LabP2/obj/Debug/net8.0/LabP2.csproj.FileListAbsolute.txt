@@ -1,0 +1,7 @@
+F:\Csharp\LabP2\obj\Debug\net8.0\LabP2.csproj.AssemblyReference.cache
+F:\Csharp\LabP2\obj\Debug\net8.0\LabP2.GeneratedMSBuildEditorConfig.editorconfig
+F:\Csharp\LabP2\obj\Debug\net8.0\LabP2.AssemblyInfoInputs.cache
+F:\Csharp\LabP2\obj\Debug\net8.0\LabP2.AssemblyInfo.cs
+F:\Csharp\LabP2\obj\Debug\net8.0\LabP2.csproj.CoreCompileInputs.cache
+F:\Csharp\LabP2\obj\Debug\net8.0\LabP2.MvcApplicationPartsAssemblyInfo.cs
+F:\Csharp\LabP2\obj\Debug\net8.0\LabP2.MvcApplicationPartsAssemblyInfo.cache

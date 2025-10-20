@@ -1,0 +1,29 @@
+{
+  "id": null,
+  "title": "Database Metrics Dashboard",
+  "timezone": "browser",
+  "panels": [
+    {
+      "type": "graph",
+      "title": "Insert operations",
+      "targets": [{ "expr": "db_inserts_total", "legendFormat": "Inserts" }]
+    },
+    {
+      "type": "graph",
+      "title": "Update operations",
+      "targets": [{ "expr": "db_updates_total", "legendFormat": "Updates" }]
+    },
+    {
+      "type": "graph",
+      "title": "Select operations",
+      "targets": [{ "expr": "db_selects_total", "legendFormat": "Selects" }]
+    },
+    {
+      "type": "gauge",
+      "title": "Last query duration (ms)",
+      "targets": [{ "expr": "db_last_query_duration_ms" }]
+    }
+  ],
+  "schemaVersion": 30,
+  "version": 1
+}
